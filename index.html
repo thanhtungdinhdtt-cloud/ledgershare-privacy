@@ -1,185 +1,73 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy Policy — LedgerShare</title>
 <style>
-  :root {
-    --accent: #0F7B6C;
-    --accent-light: #ECF4F1;
-    --ink: #17231F;
-    --ink-soft: #4B5A55;
-    --paper: #F7FAF9;
-    --card: #FFFFFF;
-    --rule: #DCE7E3;
-  }
-  * { box-sizing: border-box; }
-  body {
-    margin: 0;
-    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
-    background: var(--paper);
-    color: var(--ink);
-    line-height: 1.65;
-  }
-  .wrap {
-    max-width: 720px;
-    margin: 0 auto;
-    padding: 56px 24px 96px;
-  }
-  .eyebrow {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    font-size: 13px;
-    font-weight: 600;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
-    color: var(--accent);
-    margin-bottom: 14px;
-  }
-  .eyebrow::before {
-    content: "";
-    width: 18px;
-    height: 2px;
-    background: var(--accent);
-    display: inline-block;
-  }
-  h1 {
-    font-size: 34px;
-    font-weight: 800;
-    letter-spacing: -0.02em;
-    margin: 0 0 8px;
-  }
-  .meta {
-    color: var(--ink-soft);
-    font-size: 14px;
-    margin-bottom: 40px;
-  }
-  .lede {
-    background: var(--accent-light);
-    border: 1px solid var(--rule);
-    border-radius: 14px;
-    padding: 22px 24px;
-    font-size: 16px;
-    margin-bottom: 44px;
-  }
-  .lede strong { color: var(--accent); }
-  h2 {
-    font-size: 20px;
-    font-weight: 700;
-    margin: 44px 0 14px;
-    padding-top: 20px;
-    border-top: 1px solid var(--rule);
-  }
-  h2 .num {
-    color: var(--accent);
-    font-variant-numeric: tabular-nums;
-    margin-right: 8px;
-  }
-  h3 {
-    font-size: 15px;
-    font-weight: 700;
-    margin: 22px 0 8px;
-  }
-  p { margin: 0 0 14px; color: var(--ink); }
-  ul { margin: 0 0 14px; padding-left: 22px; }
-  li { margin-bottom: 6px; }
-  .card {
-    background: var(--card);
-    border: 1px solid var(--rule);
-    border-radius: 12px;
-    padding: 18px 20px;
-    margin: 16px 0;
-  }
-  .placeholder {
-    background: #FFF6E9;
-    border: 1px dashed #E0B25C;
-    color: #8A5A12;
-    padding: 2px 8px;
-    border-radius: 6px;
-    font-size: 14px;
-  }
-  footer {
-    margin-top: 56px;
-    padding-top: 24px;
-    border-top: 1px solid var(--rule);
-    font-size: 13px;
-    color: var(--ink-soft);
-  }
-  a { color: var(--accent); }
+  :root { color-scheme: light dark; }
+  body { font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 760px; margin: 0 auto; padding: 24px 20px 64px; }
+  h1 { font-size: 1.8rem; margin-bottom: .2em; }
+  h2 { font-size: 1.25rem; margin-top: 2em; }
+  h3 { font-size: 1.05rem; margin-top: 1.4em; }
+  a { color: #0a7a6b; word-break: break-word; }
+  li { margin: .4em 0; }
 </style>
 </head>
 <body>
-<div class="wrap">
-
-  <div class="eyebrow">LedgerShare</div>
-  <h1>Privacy Policy</h1>
-  <p class="meta">Effective date: <span class="placeholder">August 26, 2026</span> · Last updated: <span class="placeholder">August 26, 2026</span></p>
-
-  <div class="lede">
-    The most important thing to know: <strong>all of your financial data is stored directly in your own iCloud account</strong> through Apple's CloudKit — never on any server we operate. We do not have, and technically cannot have, access to the contents of your ledger.
-  </div>
-
-  <h2><span class="num">1.</span>Introduction</h2>
-  <p>LedgerShare ("we", "the app") is a family expense-tracking app for iOS. This policy explains how the app handles your data when you use it.</p>
-
-  <h2><span class="num">2.</span>Information We Collect</h2>
-
-  <h3>2.1 Financial data you enter</h3>
-  <p>Transactions (date, amount, notes), categories, payment methods, and balances you enter into the app. All of this is stored in CloudKit — a private or shared database tied to your iCloud account, with Apple operating the storage infrastructure.</p>
-
-  <h3>2.2 Information when sharing a ledger with others</h3>
-  <p>If you invite family members to share a ledger, this feature uses CloudKit's native sharing mechanism (CKShare). The name and Apple ID-linked address of an invited person may be shown to you through Apple's own system sharing screen — this is standard CloudKit behavior, not data LedgerShare itself collects or stores separately.</p>
-
-  <h3>2.3 App preferences</h3>
-  <p>Language, display currency, and other preferences are stored <strong>locally on your device only</strong> — not synced via CloudKit, never leaving your device.</p>
-
-  <h2><span class="num">3.</span>Information We Do NOT Collect</h2>
-  <p>We do not collect, store, or have access to:</p>
-  <ul>
-    <li>Your financial data or any content you enter into the app</li>
-    <li>Device identifiers for advertising or tracking purposes</li>
-    <li>Location, contacts, photos, or any data outside what the app needs</li>
-    <li>Usage analytics</li>
-  </ul>
-  <div class="card">
-    The app currently does <strong>not display advertising</strong>. If we integrate advertising in the future, this policy will be updated before that feature launches, specifying what data (if any) is shared with advertising partners.
-  </div>
-
-  <h2><span class="num">4.</span>How Your Data is Stored</h2>
-  <p>LedgerShare is built entirely on CloudKit — we do not own or operate any backend server of our own. This means:</p>
-  <ul>
-    <li>Your data lives in your own iCloud account, protected by Apple's security infrastructure</li>
-    <li>We cannot view, copy, or restore your data — even if you contact us for support</li>
-    <li>Syncing across your devices, and with shared members, goes through Apple's infrastructure, governed by <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple's own Privacy Policy</a></li>
-  </ul>
-
-  <h2><span class="num">5.</span>Sharing Data with Third Parties</h2>
-  <p>We do not sell, rent, or share your data with any third party for commercial purposes. The only party involved in storing your data is Apple, as the iCloud/CloudKit infrastructure provider — not a recipient of data from us.</p>
-
-  <h2><span class="num">6.</span>Your Rights and Control</h2>
-  <ul>
-    <li><strong>Partial deletion</strong> — delete or archive any transaction, payment method, category, or an entire ledger at any time within the app</li>
-    <li><strong>Delete All Data</strong> — the "Delete All Data" option in Settings permanently deletes every ledger you own and leaves every ledger shared with you, in just a few taps</li>
-    <li><strong>System-level control</strong> — since your data lives in your own iCloud, you can also manage or delete it through your device's iCloud Settings</li>
-  </ul>
-  <p>Because we don't retain any copy of your data ourselves, there's no separate "data deletion request" to submit to us beyond what you can already do directly in the app or through iCloud.</p>
-
-  <h2><span class="num">7.</span>Children's Privacy</h2>
-  <p>LedgerShare is not directed at children under 13, and we do not knowingly collect information from children.</p>
-
-  <h2><span class="num">8.</span>Changes to This Policy</h2>
-  <p>We may update this policy when the app changes materially (for example, when advertising is integrated). The most recent update date is always shown at the top of this page.</p>
-
-  <h2><span class="num">9.</span>Contact</h2>
-  <p>If you have questions about this policy, contact: <span class="placeholder">thanhtungdinh.dtt@gmail.com</span></p>
-
-  <footer>
-    This document was prepared by the LedgerShare team based on the app's actual technical architecture, and is not legal advice. If distributing to users in regions with specific regulations (e.g. EU — GDPR, California — CCPA), have this reviewed by a lawyer before publishing.
-  </footer>
-
-</div>
+<h1>Privacy Policy — LedgerShare</h1>
+<p><strong>Effective date:</strong> December 12, 2026<br><strong>Last updated:</strong> December 12, 2026</p>
+<h2>1. Introduction</h2>
+<p>LedgerShare ("the app") is a family expense-tracking app for iPhone, developed by Tu Ly ("I", "me"). This policy explains what information the app uses, where it goes, and the choices you have. I wrote it to be read, so it is short and specific.</p>
+<p>In one paragraph: your ledger lives in your own iCloud account. I run no server that stores your financial data. The app shows ads from Google AdMob unless you buy LedgerShare Pro. There is also an optional <strong>AI Assistant</strong> (off by default, switched on in Settings, and only usable after I approve your account). If you use it, the text of your questions and the spending information needed to answer them are sent to Anthropic, the company that makes Claude, through a small server I run on AWS.</p>
+<h2>2. Information the app handles</h2>
+<h3>2.1 Your ledger (financial data)</h3>
+<p>Transactions, categories, payment methods and notes that you enter are stored in Apple's CloudKit, in your iCloud account (or in the iCloud account of the person who shares a ledger with you). I do not have a server that receives or stores this data, and I cannot read it.</p>
+<h3>2.2 Ledger sharing</h3>
+<p>If you share a ledger, Apple's CloudKit sharing is used. People you invite can see and edit that ledger according to the permission you give them. Sharing is managed by Apple, not by me.</p>
+<h3>2.3 Preferences</h3>
+<p>Your language and display currency are stored only on your device.</p>
+<h3>2.4 Purchases</h3>
+<p>LedgerShare Pro is bought through Apple's in-app purchase. Apple handles payment; I do not receive your payment details.</p>
+<h3>2.5 Advertising (AdMob)</h3>
+<p>Unless you have LedgerShare Pro, the app shows banner ads from Google AdMob. AdMob may collect device identifiers (such as the advertising identifier), advertising data, product-interaction data, and crash and performance diagnostics, and may use them for ad delivery, measurement and fraud prevention. On iOS, the app asks for your permission through Apple's App Tracking Transparency prompt before AdMob can use the advertising identifier for personalized ads. If you decline, you can still use the app; ads are then not personalized. You can change this at any time in iOS Settings → Privacy &amp; Security → Tracking. Google's practices are described at <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a>.</p>
+<h3>2.6 AI Assistant (optional)</h3>
+<p>The Assistant is a chat feature that answers questions about your spending (for example "How much did we spend on food this month?") and can propose a new transaction from a message or a receipt photo. It is <strong>off by default</strong>. It only appears after you turn on "AI Assistant" in Settings, and it only works after you sign in with Apple and I approve your account. If you never turn it on, none of this section applies to you.</p>
+<p>When you use the Assistant:</p>
+<ul>
+<li><strong>Sign in with Apple.</strong> The app does not request your email address or real name. I receive an anonymous, app-specific Apple user ID. You may also type a display name so that I can recognize your request; I see that name when I review it.</li>
+<li><strong>What is sent when you ask a question.</strong> The text you type, and the information the Assistant looks up on your device to answer it (for example totals, category names, payment-method names, and the dates, amounts and notes of the transactions involved), are sent over an encrypted connection to a small server I run on Amazon Web Services (Tokyo region). The server forwards the request to Anthropic's Claude API and returns the answer. The server uses your messages only to relay them. <strong>It does not store the content of your questions, answers or ledger.</strong></li>
+<li><strong>Receipt photos.</strong> When you attach a receipt photo (from your photo library or the camera), the text is read <strong>on your device</strong> using Apple's Vision framework. <strong>The photo itself is never uploaded.</strong> Only the recognized text, trimmed to a limited length, is sent with your question. The camera is used only when you choose to take a photo, and the app asks your permission first.</li>
+<li><strong>Adding transactions.</strong> The Assistant can only propose a transaction. Nothing is added to your ledger until you confirm it on a card, and you can undo it afterwards.</li>
+<li><strong>What the server keeps.</strong> The Apple user ID, the display name you typed, your approval status, and daily usage counters (number of questions and requests, and token counts) used to enforce daily limits and to monitor cost. Daily counters are deleted automatically after about 8 days. Technical logs record events with a shortened, hashed user tag, never the content of your messages, and are deleted after 30 days.</li>
+<li><strong>What Anthropic does with it.</strong> Anthropic processes your request to produce an answer. Under Anthropic's commercial API terms, it does not use this data to train its models, and it keeps inputs and outputs for a limited period (currently up to 30 days, longer only where needed for safety or legal reasons) before deleting them. See <a href="https://privacy.claude.com">https://privacy.claude.com</a> for Anthropic's current terms. The request I send does not include your Apple user ID or display name.</li>
+<li><strong>Chat history on your device.</strong> The conversation is saved in a file in the app's private storage on your iPhone so you can continue it later. It is not synced to iCloud or sent to my server, and it is excluded from device backups. It is removed when you choose "New conversation", when you sign out of or lose access to the Assistant, or when you delete the app.</li>
+</ul>
+<h2>3. Information I do not collect</h2>
+<p>I do not sell your data, and I do not use your ledger for advertising. I do not collect your email address, phone number, contacts, location or health data. I do not build a profile of your spending on any server of mine.</p>
+<h2>4. How your data is stored and protected</h2>
+<p>Ledger data is stored by Apple in iCloud and protected by Apple's security. Communication with my server and with Anthropic uses HTTPS. The Assistant's session token is stored in the iOS Keychain. Access to the Assistant is checked on the server on every request, not only in the app.</p>
+<h2>5. Sharing with third parties</h2>
+<ul>
+<li><strong>Apple</strong> (iCloud/CloudKit, in-app purchase, Sign in with Apple).</li>
+<li><strong>Google AdMob</strong> (advertising), as described in 2.5.</li>
+<li><strong>Amazon Web Services</strong> (hosts my small Assistant server; Tokyo region), only if you use the Assistant.</li>
+<li><strong>Anthropic</strong> (processes Assistant requests), only if you use the Assistant.</li>
+</ul>
+<p>I do not share your data with anyone else, except where the law requires it.</p>
+<h2>6. Your rights and control</h2>
+<ul>
+<li><strong>Ledger data:</strong> edit or delete it in the app, use "Delete All Data" in Settings, or manage the app's iCloud data in iOS Settings → [your name] → iCloud.</li>
+<li><strong>Assistant:</strong> turn it off in Settings at any time. Choose "New conversation" to delete the saved chat, or sign out from the Assistant menu. Signing out only affects the device you are using.</li>
+<li><strong>Assistant account data:</strong> to have the record the server holds about you (Apple user ID, display name, approval status) deleted, email me at the address below. I will delete it, and usage counters expire on their own.</li>
+<li><strong>Advertising:</strong> change your tracking choice in iOS Settings, or remove ads by buying LedgerShare Pro.</li>
+<li>If you live in the EU/EEA, the UK, Japan, California or another place with data-protection rights, you may ask me for access to, correction of, or deletion of personal data I hold. Email me and I will respond.</li>
+</ul>
+<h2>7. Children's privacy</h2>
+<p>The app is not directed at children under 13, and I do not knowingly collect personal information from them. The Assistant requires my approval before it can be used.</p>
+<h2>8. Changes to this policy</h2>
+<p>If I change how the app handles data, I will update this page and the "Last updated" date before the change takes effect in the app.</p>
+<h2>9. Contact</h2>
+<p>Tu Ly — <a href="mailto:thanhtungdinh.dtt@gmail.com">thanhtungdinh.dtt@gmail.com</a></p>
 </body>
 </html>
-
