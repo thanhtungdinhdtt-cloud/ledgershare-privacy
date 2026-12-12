@@ -121,7 +121,7 @@
   <p class="meta">Questions, issues, or feedback — we're here to help.</p>
 
   <div class="lede">
-    <strong>Quick reminder:</strong> LedgerShare stores all of your data in your own iCloud account, not on any server we run. If something looks missing, the most common cause is being signed into a different Apple ID than the one you used originally — check the Settings app on your device.
+    <strong>Quick reminder:</strong> LedgerShare stores your ledger in your own iCloud account, not on any server we run. The optional AI Assistant (off by default) is the one exception to "everything stays between your device and iCloud": see the question about it below. If something looks missing, the most common cause is being signed into a different Apple ID than the one you used originally — check the Settings app on your device.
   </div>
 
   <div class="contact-card">
@@ -153,8 +153,13 @@
   </div>
 
   <div class="faq-item">
+    <h3>What is the AI Assistant, and what does it send?</h3>
+    <p>It is an optional chat that answers questions about your spending and can propose a new transaction for you to confirm. It is off by default, is switched on in Settings, and works only after you sign in with Apple and your account is approved. When you use it, your question and the spending information needed to answer it are sent through a small server we run on AWS to Anthropic, the company that makes Claude. Receipt photos stay on your device; only the text read from them is sent. Details are in the <a href="index.html">Privacy Policy</a>.</p>
+  </div>
+
+  <div class="faq-item">
     <h3>How do I delete my data?</h3>
-    <p>In the app, go to Settings → Delete All Data to permanently remove every ledger you own and leave any shared with you. You can also manage or delete your data anytime through your device's own iCloud Settings, since that's where it all lives.</p>
+    <p>In the app, go to Settings → Delete All Data to permanently remove every ledger you own and leave any shared with you. You can also manage or delete your ledger data anytime through your device's own iCloud Settings. If you used the AI Assistant, choose "New conversation" to delete the saved chat, and email us to delete the account record on our server.</p>
   </div>
 
   <div class="faq-item">
